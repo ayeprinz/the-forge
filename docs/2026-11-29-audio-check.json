@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-29",
+  "spoken_characters": 42908,
+  "voices": {
+    "ash": {
+      "integrated_lufs": -16.52,
+      "true_peak": -1.35
+    },
+    "sage": {
+      "integrated_lufs": -16.8,
+      "true_peak": -1.05
+    }
+  },
+  "speech_minutes": 49.29,
+  "duration_seconds": 3014.92,
+  "voice_difference_lu": 0.28,
+  "usage": {
+    "usd": 0.8484839999999999,
+    "calls": 70,
+    "uncertain": false
+  },
+  "revision": "2026-11-29"
+}
