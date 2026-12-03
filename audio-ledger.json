@@ -592,6 +592,13 @@
       "status": "reserved",
       "run_id": "46741494296",
       "attempt": "1"
+    },
+    "2026-12-03": {
+      "reserved_usd": 2,
+      "month": "2026-12",
+      "status": "reserved",
+      "run_id": "47015754394",
+      "attempt": "1"
     }
   }
 }
